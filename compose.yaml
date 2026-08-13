@@ -1,0 +1,5 @@
+services:
+  pybullet:
+    build:
+      context: ./simulations/pybullet_sim
+    command: python simulation.py
