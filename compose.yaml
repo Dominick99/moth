@@ -1,5 +1,8 @@
 services:
   pybullet:
     build:
-      context: ./simulations/pybullet_sim
-    command: python simulation.py
+      context: .
+      dockerfile: simulations/pybullet_sim/Dockerfile
+    command: python -m simulations.pybullet_sim.simulation
+    volumes:
+      - ./artifacts:/app/artifacts
